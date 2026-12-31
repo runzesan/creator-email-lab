@@ -1,6 +1,6 @@
 # Creator Email Lab — 已上线网站（Static HTML）
 
-这是给 A 线（英文邮件营销）用的静态网站。**已上线地址：https://runzesan.github.io/creator-email-lab/**（GitHub 仓库 `runzesan/creator-email-lab`，main 分支根目录，GitHub Pages）。本地上传到 GitHub 的是扁平化版本 `site_flat/`；`site/` 是带 `articles/` 子目录的源结构。
+这是给 A 线（英文邮件营销）用的静态网站。**已上线地址：https://runzesan.github.io/creator-email-lab/**（GitHub 仓库 `runzesan/creator-email-lab`，main 分支根目录，GitHub Pages）。本地上传到 GitHub 的是扁平化版本 `site_flat/`；`site/` 是带 `articles/` 子目录的源结构。当前有 4 篇原创文章。
 
 ## 文件结构
 ```
@@ -13,6 +13,7 @@ site/
 ├─ sitemap.xml                    站点地图
 ├─ articles/
 │  ├─ beehiiv-vs-kit.html                 第一篇文章（Beehiiv vs Kit）
+│  ├─ beehiiv-tutorial-first-newsletter.html 第四篇文章（Beehiiv 新手教程）
 │  ├─ beehiiv-vs-getresponse.html         第三篇文章（Beehiiv vs GetResponse）
 │  └─ kit-welcome-sequence-tutorial.html  第二篇文章（Kit 欢迎序列教程）
 └─ README.md
