@@ -1,28 +1,29 @@
-# Creator Email Lab — 最小网站（Static HTML）
+# Creator Email Lab — 已上线网站（Static HTML）
 
-这是给 A 线（英文邮件营销）用的最小网站，`site/` 目录可直接部署到任何静态托管。
+这是给 A 线（英文邮件营销）用的静态网站。**已上线地址：https://runzesan.github.io/creator-email-lab/**（GitHub 仓库 `runzesan/creator-email-lab`，main 分支根目录，GitHub Pages）。本地上传到 GitHub 的是扁平化版本 `site_flat/`；`site/` 是带 `articles/` 子目录的源结构。
 
 ## 文件结构
 ```
 site/
 ├─ index.html                     首页
-├─ about.html                     关于页（含作者占位符）
+├─ about.html                     关于页
 ├─ affiliate-disclosure.html      联盟披露
 ├─ styles.css
 ├─ articles/
 │  ├─ beehiiv-vs-kit.html                 第一篇文章（Beehiiv vs Kit）
+│  ├─ beehiiv-vs-getresponse.html         第三篇文章（Beehiiv vs GetResponse）
 │  └─ kit-welcome-sequence-tutorial.html  第二篇文章（Kit 欢迎序列教程）
 └─ README.md
 ```
 
-## 上线前要替换的占位符
-1. **`[BEEHIIV_AFF_LINK]`**（articles/beehiiv-vs-kit.html，共 2 处）→ Beehiiv 联盟链接。
-2. **`[KIT_AFF_LINK]`**（articles/beehiiv-vs-kit.html，共 2 处）→ Kit 联盟链接。
+## 当前占位符状态
+1. **Beehiiv 联盟链接已替换**为 `https://www.beehiiv.com/?via=san-l`（articles/beehiiv-vs-kit.html）。
+2. **Kit 链接暂用官网 `https://kit.com/`**（非联盟链接），并在页面上标注 official site；等 Kit 联盟通过后替换成专属链接。Kit 欢迎序列教程页的披露已改为“本页当前为官网非联盟链接”。
 3. 文章里的价格若要更新：改 `articles/beehiiv-vs-kit.html` 中 Pricing at a glance 部分及日期。
 
 > 作者名已按品牌名 "Creator Email Lab" 处理，联系邮箱用 runzesan@gmail.com；如果以后买了域名邮箱再替换。
 
-> 建议在拿到联盟链接前先不放 `href="#"` 让用户点到空链接；要么先隐藏 CTA，要么先放官网非联盟链接（`https://www.beehiiv.com` / `https://kit.com`）并保留占位注释。上线前替换成你自己的联盟链接。
+> 2026-12-31 已修正不实表述：关于页与联盟披露页不再声称“hands-on/我测试过/录屏”，改为说明内容基于官方文档、公开定价和演示；实际未使用的工具不声称使用过。
 
 ## 部署方式（任选一个）
 ### A. Cloudflare Pages（免费、国内访问一般较稳）
