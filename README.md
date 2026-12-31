@@ -28,6 +28,13 @@ site/
 
 > 2026-12-31 已修正不实表述：关于页与联盟披露页不再声称“hands-on/我测试过/录屏”，改为说明内容基于官方文档、公开定价和演示；实际未使用的工具不声称使用过。
 
+## Newsletter 订阅表单
+
+- Beehiiv 表单名：`Creator Email Lab - site inline`（表单 ID：`90ae62a9-3337-4271-a715-0f9ab3e81942`）。
+- 布局：Regular / Inline；标题 “Get the next email-tool guide”，副标题 “New tutorials and comparisons, straight to your inbox. No spam.”。
+- 位置：首页底部 `index.html` 的 `.newsletter-signup` 容器内，并加载 Beehiiv attribution 脚本。
+- 目前只收集 email；欢迎邮件/自动化尚未启用，后续配置后再对订阅者发送。
+
 ## 部署方式（任选一个）
 ### A. Cloudflare Pages（免费、国内访问一般较稳）
 1. 注册 Cloudflare → Pages → Create project → Direct Upload → 上传 `site` 文件夹（或先上传 zip）。
