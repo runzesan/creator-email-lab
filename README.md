@@ -32,7 +32,7 @@ site/
 
 - Beehiiv 表单名：`Creator Email Lab - site inline`（表单 ID：`90ae62a9-3337-4271-a715-0f9ab3e81942`）。
 - 布局：Regular / Inline；标题 “Get the next email-tool guide”，副标题 “New tutorials and comparisons, straight to your inbox. No spam.”。
-- 位置：首页底部 `index.html` 的 `.newsletter-signup` 容器内，并加载 Beehiiv attribution 脚本。
+- 位置：首页底部 `index.html` 与四篇文章末尾的 `.newsletter-signup` 容器内，并加载 Beehiiv attribution 脚本。
 - 目前只收集 email；欢迎邮件/自动化尚未启用，后续配置后再对订阅者发送。
 
 ## 部署方式（任选一个）
