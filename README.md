@@ -9,6 +9,8 @@ site/
 ├─ about.html                     关于页
 ├─ affiliate-disclosure.html      联盟披露
 ├─ styles.css
+├─ robots.txt                     搜索引擎抓取规则
+├─ sitemap.xml                    站点地图
 ├─ articles/
 │  ├─ beehiiv-vs-kit.html                 第一篇文章（Beehiiv vs Kit）
 │  ├─ beehiiv-vs-getresponse.html         第三篇文章（Beehiiv vs GetResponse）
@@ -45,6 +47,6 @@ site/
 - 建议配一个域名邮箱（如 `hello@yourdomain.com`），通过 Cloudflare Email Routing 免费转发到你的常用邮箱——能提高申请通过率，也比 QQ 邮箱显得专业。
 
 ## 注意
-- `about.html` 里不要写"虚构的从业 10 年"之类经历；如你是新手，可写 "I'm a creator who has spent too many weekends comparing email tools..." 或改成你的真实背景。
+- `about.html` 里不要写虚构的从业年限、实测或录屏经历；如你是新手，直接写真实背景，并注明内容基于官方文档、公开定价和演示。
 - 不要把别人的联盟链接/文章照搬过来；这个站的文章已按事实来源写好，可直接用/改。
-- 上线后把 `https://yourdomain.com` 发给我，我继续补第二篇文章、隐私政策等（如需）。
+- 已上线三篇文章与 About / Disclosure 页面；后续可补隐私政策、更多对比与教程。
