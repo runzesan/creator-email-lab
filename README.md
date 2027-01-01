@@ -8,6 +8,7 @@ site/
 ├─ index.html                     首页
 ├─ about.html                     关于页
 ├─ affiliate-disclosure.html      联盟披露
+├─ privacy.html                   隐私政策与公开联系方式
 ├─ styles.css
 ├─ robots.txt                     搜索引擎抓取规则
 ├─ sitemap.xml                    站点地图
@@ -26,6 +27,8 @@ site/
 
 > 作者名已按品牌名 "Creator Email Lab" 处理，联系邮箱用 runzesan@gmail.com；如果以后买了域名邮箱再替换。
 
+> 2027-01-01 起站点新增 Privacy Policy 页面；About 页公开联系邮箱与邮寄地址 `Creator Email Lab, 2055 Sacramento Street, San Francisco, CA 94109, United States`。全站页脚均链接 Home / About / Privacy Policy / Affiliate Disclosure。
+
 > 2026-12-31 已修正不实表述：关于页与联盟披露页不再声称“hands-on/我测试过/录屏”，改为说明内容基于官方文档、公开定价和演示；实际未使用的工具不声称使用过。
 
 ## Newsletter 订阅表单
@@ -34,6 +37,12 @@ site/
 - 布局：Regular / Inline；标题 “Get the next email-tool guide”，副标题 “New tutorials and comparisons, straight to your inbox. No spam.”。
 - 位置：首页底部 `index.html` 与四篇文章末尾的 `.newsletter-signup` 容器内，并加载 Beehiiv attribution 脚本。
 - 已启用 Beehiiv 单封欢迎邮件（主题 “Welcome to Creator Email Lab”）；多封欢迎自动化尚未配置。
+- 邮件页脚地址已填写并保存：`Robert W Hanel, 2055 Sacramento Street, San Francisco, CA 94109, United States`（Beehiiv 的地址编辑器没有单独姓名栏，因此姓名放在街道行首）。
+
+## 隐私与公开经营信息
+
+- `privacy.html` 说明网站与邮件列表收集哪些信息（订阅邮箱、读者主动发来的邮件、GitHub Pages 托管日志）、Beehiiv 作为订阅与投递服务商、联盟链接可能设置的归因 Cookie、数据处理与读者选择，以及联系/退出方式。
+- 站点不作为独立法律主体或公司出现，也不声称已有注册公司、固定团队、实测经历或商业成绩。About 页明确作者是新手，内容基于官方文档、公开定价与演示，未实际使用就不声称用过。
 
 ## 部署方式（任选一个）
 ### A. Cloudflare Pages（免费、国内访问一般较稳）
@@ -57,4 +66,4 @@ site/
 ## 注意
 - `about.html` 里不要写虚构的从业年限、实测或录屏经历；如你是新手，直接写真实背景，并注明内容基于官方文档、公开定价和演示。
 - 不要把别人的联盟链接/文章照搬过来；这个站的文章已按事实来源写好，可直接用/改。
-- 已上线三篇文章与 About / Disclosure 页面；后续可补隐私政策、更多对比与教程。
+- 已上线四篇文章、隐私政策、订阅表单与 About / Disclosure 页面；后续继续补充原创对比与教程。
